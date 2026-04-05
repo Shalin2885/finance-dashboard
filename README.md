@@ -366,3 +366,5 @@ Mobile (iOS/Android) Latest
 MIT © [Your Name] – Free for personal and commercial use.
 
 Made with ❤️ using React and Tailwind CSS
+<img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/137205a1-bac8-42db-9534-d45893776504" />
+
