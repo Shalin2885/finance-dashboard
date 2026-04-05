@@ -1,7 +1,7 @@
 FinanceHub Dashboard
 A modern, fully responsive personal finance management application built with React and Tailwind CSS. Track your income, expenses, financial goals, and gain insights with interactive charts and smart suggestions.
 
-https://via.placeholder.com/1200x600?text=FinanceHub+Dashboard
+https://finance-dashboard-iota-virid.vercel.app/
 
 📋 Table of Contents
 Features
@@ -367,4 +367,6 @@ MIT © [Your Name] – Free for personal and commercial use.
 
 Made with ❤️ using React and Tailwind CSS
 <img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/137205a1-bac8-42db-9534-d45893776504" />
+
+https://finance-dashboard-iota-virid.vercel.app/
 
