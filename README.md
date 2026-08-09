@@ -7,6 +7,8 @@ FinanceHub allows users to monitor their financial activity through an intuitive
 The application is designed with a reusable component architecture, centralized state management, persistent local storage, responsive UI, interactive charts, role-based UI controls, and export functionality.
 
 ---
+<img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/79c94113-6023-47f1-a02a-dc23f8f03586" />
+
 
 ## 🌐 Live Demo
 
@@ -1447,7 +1449,6 @@ GitHub Repository
 Add your actual GitHub repository URL here.
 
 Made with ❤️ using React and Tailwind CSS
-<img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/137205a1-bac8-42db-9534-d45893776504" />
 
 https://finance-dashboard-iota-virid.vercel.app/
 
